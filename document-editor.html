@@ -1,11 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T536GM7L"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18601175605"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+
+  (function () {
+    // Keep emails, user IDs and document IDs out of the URL sent to Google
+    var u = new URL(window.location.href);
+    ['id', 'share', 'ownerUid', 'ownerEmail', 'role'].forEach(function (k) {
+      u.searchParams.delete(k);
+    });
+    gtag('config', 'AW-18601175605', { page_location: u.href });
+  })();
 </script>
 <meta charset="UTF-8">
 <title>Pro Document— Document Editor</title>
